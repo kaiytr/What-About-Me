@@ -7,23 +7,21 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;700&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Noto Sans KR', sans-serif; }
+        
         body {
-            height: 100vh;
+            color: #333;
+            background-color: #ffffff;
+        }
+
+        #about {
+            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
-            background-color: #f9f9f9;
-            color: #333;
             padding: 40px;
+            background-color: #ffffff;
         }
-        .page-title {
-            font-size: 2.5rem;
-            margin-bottom: 30px;
-            color: #333;
-            border-bottom: 4px solid #2db400;
-            padding-bottom: 8px;
-            display: inline-block;
-        }
+
         .about-container {
             display: flex;
             width: 90%; 
@@ -33,59 +31,53 @@
             border-radius: 15px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.08);
             align-items: center;
+            flex-direction: column;
         }
-        .profile-photo {
-            flex: 1; 
-            display: flex;
-            justify-content: center;
-            min-width: 250px; 
+
+        .page-title {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #333;
+            border-bottom: 4px solid #2db400;
+            padding-bottom: 8px;
+            display: inline-block;
         }
-        .photo-placeholder {
-            width: 250px;
-            height: 250px;
-            background-color: #ddd;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: #888;
-            font-size: 1.5rem;
-            border: 5px solid #2db400; 
-        }
+
         .about-text {
-            flex: 2; 
-            padding-left: 50px;
-            text-align: left;
+            text-align: center;
         }
+
         .about-text p {
             font-size: 1.3rem;
             line-height: 2; 
             margin-top: 10px;
         }
+
         @media (max-width: 900px) {
-            .about-container { flex-direction: column; padding: 30px; }
-            .profile-photo { margin-bottom: 30px; }
-            .about-text { padding-left: 0; text-align: center; }
-            .page-title { margin: 0 auto 30px auto; }
+            .about-container { padding: 30px; }
+            .page-title { font-size: 2rem; }
+        }
+
+        @media (max-width: 600px) {
+            .about-container { padding: 20px; }
+            .page-title { font-size: 1.8rem; }
+            .about-text p { font-size: 1.1rem; }
         }
     </style>
 </head>
 <body>
-    <div class="about-container">
-        <div class="profile-photo">
-            <div class="photo-placeholder">
-                <span></span>
+    <section id="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2 class="page-title">About Me</h2>
+                <p>
+                    안녕하세요!<br>
+                    <strong>선린인터넷고등학교 소프트웨어과</strong>에 재학 중인 이승찬입니다.<br><br>
+                    현재 C,real 게임개발 동아리에 속해 있으며, 게임 개발을 위한 다양한 스터디와 프로젝트를 진행하고 있습니다.<br>
+                    사용자에게 깊은 몰입감과 재미를 선사하는 게임을 만드는 것이 저의 궁극적인 목표입니다.
+                </p>
             </div>
         </div>
-        <div class="about-text">
-            <h2 class="page-title">About Me</h2>
-            <p>
-                안녕하세요!<br>
-                <strong>선린인터넷고등학교 소프트웨어과</strong>에 재학 중인 이승찬입니다.<br><br>
-                현재 C,real 게임개발 동아리에 속해 있으며, 게임 개발을 위한 다양한 스터디와 프로젝트를 진행하고 있습니다.<br>
-                사용자에게 깊은 몰입감과 재미를 선사하는 게임을 만드는 것이 저의 궁극적인 목표입니다.
-            </p>
-        </div>
-    </div>
+    </section>
 </body>
 </html>

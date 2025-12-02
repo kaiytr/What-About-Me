@@ -4,25 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>이승찬 - 인트로</title>
-    <!-- Noto Sans KR 폰트 -->
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght=700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;700&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Noto Sans KR', sans-serif; }
+        
         body {
-            height: 100vh;
+            color: #333;
+            background-color: #ffffff;
+        }
+
+        #intro {
+            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
-            background-color: #ffffff;
-            color: #333;
             flex-direction: column;
+            background-color: #ffffff;
         }
+
         .intro-text {
             font-size: 5rem; 
             font-weight: bold;
-            color: #2db400; /* 선린 그린 */
+            color: #2db400;
             text-align: center;
         }
+
         .sub-text {
             font-size: 2rem; 
             color: #666;
@@ -30,16 +36,21 @@
             text-align: center;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 900px) {
             .intro-text { font-size: 3.5rem; }
             .sub-text { font-size: 1.5rem; }
+        }
+
+        @media (max-width: 600px) {
+            .intro-text { font-size: 2.5rem; }
+            .sub-text { font-size: 1.2rem; }
         }
     </style>
 </head>
 <body>
-    <div class="page-container">
+    <section id="intro">
         <div class="intro-text">10614이승찬</div>
         <div class="sub-text">Future Game Developer</div>
-    </div>
+    </section>
 </body>
 </html>
