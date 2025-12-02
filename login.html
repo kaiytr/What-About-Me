@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로그인 목업</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Noto Sans KR', sans-serif; }
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f5f6f7;
+            color: #333;
+        }
+        .login-box {
+            width: 420px; 
+            padding: 35px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        .login-title {
+            font-size: 2rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #2db400; 
+        }
+        .input-group {
+            border: 1px solid #dadada;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+        .input-row {
+            padding: 12px 15px; 
+            display: flex;
+            flex-direction: column;
+        }
+        .input-row:first-child {
+            border-bottom: 1px solid #dadada;
+        }
+        .input-row label {
+            font-size: 0.8rem;
+            color: #888;
+            margin-bottom: 5px;
+        }
+        .input-box {
+            width: 100%;
+            border: none;
+            outline: none;
+            height: 25px;
+            font-size: 16px;
+        }
+        .login-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .keep-login {
+            cursor: pointer;
+        }
+        .check-icon {
+            color: #2db400;
+            margin-right: 5px;
+        }
+        .login-btn {
+            width: 100%;
+            height: 55px; 
+            background-color: #2db400; 
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 19px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .login-btn:hover {
+            background-color: #1f9e00;
+        }
+        @media (max-width: 500px) {
+            .login-box { width: 90%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2 class="login-title">Game Service Login</h2>
+        <!-- 입력 폼 그룹 -->
+        <div class="input-group">
+            <div class="input-row">
+                <label for="id_input">아이디 또는 이메일</label>
+                <input type="text" id="id_input" class="input-box" placeholder="아이디를 입력하세요">
+            </div>
+            <div class="input-row">
+                <label for="pw_input">비밀번호</label>
+                <input type="password" id="pw_input" class="input-box" placeholder="비밀번호를 입력하세요">
+            </div>
+        </div>
+
+        <!-- 로그인 옵션 -->
+        <div class="login-options">
+            <div class="keep-login">
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>로그인 상태 유지</span>
+            </div>
+            <a href="#" style="color: #666; text-decoration: none;">아이디/비밀번호 찾기</a>
+        </div>
+
+        <!-- 로그인 버튼 (실제 기능 없음) -->
+        <button class="login-btn" onclick="alert('로그인 기능은 목업입니다.')">로그인</button>
+    </div>
+</body>
+</html>

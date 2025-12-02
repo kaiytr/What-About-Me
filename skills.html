@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이승찬 - 기술 스택</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Noto Sans KR', sans-serif; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            color: #333;
+            padding: 40px;
+            flex-direction: column;
+        }
+        .page-title {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #333;
+            border-bottom: 4px solid #2db400;
+            padding-bottom: 8px;
+            display: inline-block;
+            text-align: center;
+        }
+        .stack-container {
+            text-align: center;
+            width: 100%;
+            max-width: 1000px;
+        }
+        .stack-section {
+            margin-bottom: 60px;
+        }
+        .stack-section h3 {
+            font-size: 1.8rem;
+            color: #555;
+            margin-bottom: 30px;
+            border-left: 5px solid #2db400;
+            padding-left: 15px;
+            display: inline-block;
+        }
+        .stack-icons {
+            display: flex;
+            justify-content: center;
+            gap: 40px; 
+            flex-wrap: wrap;
+        }
+        .icon-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            padding: 20px;
+            border-radius: 10px;
+            cursor: default;
+        }
+        .icon-box:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            background-color: #f0fff0;
+        }
+        .icon-box i {
+            font-size: 5rem; 
+            color: #444;
+            margin-bottom: 15px;
+        }
+        .c-lang {
+            font-size: 4rem;
+            font-weight: 900;
+            border: 5px solid;
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        @media (max-width: 600px) {
+            .icon-box i { font-size: 4rem; }
+            .c-lang { width: 80px; height: 80px; font-size: 3rem; }
+            .stack-icons { gap: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <h2 class="page-title">Technical Skills</h2>
+    <div class="stack-container">
+        <!-- 프로그래밍 언어 -->
+        <div class="stack-section">
+            <h3>Programming Languages</h3>
+            <div class="stack-icons">
+                <div class="icon-box">
+                    <i class="fa-brands fa-html5" style="color: #E34F26;"></i>
+                    <span>HTML</span>
+                </div>
+                <div class="icon-box">
+                    <i class="fa-brands fa-css3-alt" style="color: #1572B6;"></i>
+                    <span>CSS</span>
+                </div>
+                <div class="icon-box">
+                    <i class="fa-brands fa-js" style="color: #F7DF1E;"></i>
+                    <span>JS</span>
+                </div>
+                <div class="icon-box">
+                    <div class="c-lang" style="border-color: #555; color: #555;">C</div>
+                    <span>C</span>
+                </div>
+                <div class="icon-box">
+                    <div class="c-lang" style="border-color: #68217A; color: #68217A;">C#</div>
+                    <span>C#</span>
+                </div>
+                <div class="icon-box">
+                    <i class="fa-brands fa-python" style="color: #3776AB;"></i>
+                    <span>Python</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 엔진 및 툴 -->
+        <div class="stack-section">
+            <h3>Engines & Tools</h3>
+            <div class="stack-icons">
+                <div class="icon-box">
+                    <i class="fa-brands fa-unity" style="color: #000000;"></i>
+                    <span>Unity</span>
+                </div>
+                <div class="icon-box">
+                    <i class="fa-brands fa-github" style="color: #181717;"></i>
+                    <span>Github</span>
+                </div>
+                <div class="icon-box">
+                    <i class="fa-brands fa-git-alt" style="color: #F05032;"></i>
+                    <span>Git</span>
+                </div>
+                <div class="icon-box">
+                    <i class="fa-brands fa-figma" style="color: #F24E1E;"></i>
+                    <span>Figma</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
